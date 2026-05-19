@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+
+# Claude/local workspace
+.claude/
+
+# Android
+android_app/.gradle/
+android_app/.kotlin/
+android_app/build/
+android_app/app/build/
+android_app/local.properties
+
+# ESP-IDF
+build/
+.cache/
+managed_components/
+/components/
+/main/
+/server/
+/tone/
+/Task
+android_app/gemini-skills/
+android_app/app/google-services.json
+esp32_mqtt_device/build/
+esp32_mqtt_device/managed_components/
+esp32_mqtt_device/sdkconfig.old
+esp32_mqtt_device/main/mqtt_config.local.h
+
+# Local scripts/secrets
+android_app/test_mqtt.py
+android_app/main.c
