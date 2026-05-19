@@ -35,7 +35,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.viewinterop.AndroidView
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.compose.LocalLifecycleOwner
 
@@ -196,21 +195,6 @@ private fun JarvisApp() {
                 pluginStore = pluginStore,
                 connected = liveUiState.connected,
                 onBack = { currentPage = AppPage.ASSISTANT },
-            )
-        }
-
-        if (currentPage == AppPage.ASSISTANT) {
-            AndroidView(
-                factory = { ctx ->
-                    androidx.camera.view.PreviewView(ctx).apply {
-                        scaleType = androidx.camera.view.PreviewView.ScaleType.FILL_CENTER
-                        livingRoomCameraTool.surfaceProvider = this.surfaceProvider
-                    }
-                },
-                modifier = Modifier
-                    .align(Alignment.BottomEnd)
-                    .padding(16.dp)
-                    .size(120.dp, 160.dp)
             )
         }
     }

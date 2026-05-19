@@ -95,19 +95,7 @@ fun JarvisOrb(
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.SpaceBetween,
     ) {
-        Column(horizontalAlignment = Alignment.CenterHorizontally) {
-            Text(
-                "Jarvis",
-                style = MaterialTheme.typography.headlineLarge,
-                color = Color(0xFF182033),
-            )
-            Spacer(modifier = Modifier.height(6.dp))
-            Text(
-                uiState.status,
-                style = MaterialTheme.typography.bodyMedium,
-                color = Color(0xFF66708A),
-            )
-        }
+        Spacer(modifier = Modifier.height(132.dp))
 
         Box(
             modifier = Modifier
